@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Carla Sans';
+  src:
+    url('/fonts/CarlaSansLight.woff2') format('woff2'),
+    url('/fonts/CarlaSansLight.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Carla Sans';
+  src:
+    url('/fonts/CarlaSansRegular.woff2') format('woff2'),
+    url('/fonts/CarlaSansRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Carla Sans';
+  src:
+    url('/fonts/CarlaSansSemibold.woff2') format('woff2'),
+    url('/fonts/CarlaSansSemibold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Carla Sans';
+  src:
+    url('/fonts/CarlaSansBold.woff2') format('woff2'),
+    url('/fonts/CarlaSansBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: #131110;
+  color: #f2ecdf;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
